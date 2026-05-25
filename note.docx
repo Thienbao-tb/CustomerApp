@@ -1,0 +1,16 @@
+- Hiện tại thì phần chương trình khuyến mãi đang lấy tất cả các chương 
+trình "đang áp dụng" kể cả nó "còn hạn" hay "hết hạng". Cần hỏi lại chổ này nếu
+chỉ muốn hiện các chương trình đang áp dụng và còn hạn.
+
+- Hỏi lại chổ phần góp ý coi có cần làm theo kiểu góp ý theo đơn hàng không
+hiện tại đang xử lý không theo đơn hàng
+
+
+- Có cần làm chức năng quên mật khẩu không, hay chỉ là hiển thị thông tin liên hệ 
+của trình dượt viên để khách hàng liên hệ và yêu cầu cập nhật mật khẩu mới.
+
+
+
+- làm cái feedback chung với cái auth  
+
+- Đang sai chổ logout  nó không xóa token thiết bị (do bị redict về html có thẻ là không có barer token)
